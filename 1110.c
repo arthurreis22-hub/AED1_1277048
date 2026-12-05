@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1110>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1110
 Data        : 23/11/2026
 Objetivo    : Remove uma carta do topo e depois colocar a nova carta na base de uma pilha de cartas, varias vezes ate n ter mais como
 Dificuldade : <<<Entender o problema e oque ele quer, bem confuso>>>
