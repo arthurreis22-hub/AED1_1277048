@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1123>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1123
 Data        : 05/12/2026
 Objetivo    : Encontrar o menor custo para chegar ao destino respeitando a rota
 Dificuldade : <<<entender como adaptar o Dijkstra para respeitar a rota obrigatoria>>>
