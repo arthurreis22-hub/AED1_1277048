@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1077>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1077
 Data        : 05/12/2026
 Objetivo    : Converter de infixa pra pos fixa
 Dificuldade : <<<entender como funciona a estrutura de posfixa>>>
