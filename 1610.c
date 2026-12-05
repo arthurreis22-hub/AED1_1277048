@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1610>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1610
 Data        : 18/11/2026
 Objetivo    : Verificar se tem ciclos na dependencia dos documentos
 Dificuldade : <<<Usar DFS em um grafo direcionado para identificar esses ciclos>>>
