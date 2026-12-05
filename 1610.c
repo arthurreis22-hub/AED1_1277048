@@ -1,13 +1,12 @@
-
 /* --------------------------------------------------------------------------
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/<<1610>>
-Data        : 05/12/2026
-Objetivo    : Verificar se existe um ciclo em um grafo direcionado
-Dificuldade : <<<conseguir entender como identificar um ciclo no grafo>>>
-Uso de IA   : <<<explicar melhor como funciona a ordenacao topologica para detectar ciclos>>>
+Data        : 18/11/2026
+Objetivo    : Verificar se tem ciclos na dependencia dos documentos
+Dificuldade : <<<Usar DFS em um grafo direcionado para identificar esses ciclos>>>
+Uso de IA   : <<<Como saber q a dependencia de um documento ja voltou e ja tinha sido visitada>>>
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
