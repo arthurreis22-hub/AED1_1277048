@@ -1,3 +1,4 @@
+
 /* --------------------------------------------------------------------------
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
@@ -98,7 +99,7 @@ void liberarLista(No **lista, int n) {
 
 int main() {
     int t, n, m;
-    int i, origem, destino;
+    int i, j, origem, destino;
     int *grau;
     No **lista;
 
@@ -110,12 +111,12 @@ int main() {
         lista = malloc((n + 1) * sizeof(No *));
         grau = malloc((n + 1) * sizeof(int));
 
-        for (origem = 1; origem <= n; origem++) {
-            lista[origem] = NULL;
-            grau[origem] = 0;
+        for (j = 1; j <= n; j++) {
+            lista[j] = NULL;
+            grau[j] = 0;
         }
 
-        for (origem = 0; origem < m; origem++) {
+        for (j = 0; j < m; j++) {
             scanf("%d %d", &origem, &destino);
 
             inserirAresta(lista, origem, destino, grau);
@@ -132,4 +133,3 @@ int main() {
 
     return 0;
 }
-
