@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1195>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1195
 Data        : 19/11/2026
 Objetivo    : Fazer uma arvore binaria de busca e imprimir em pre ordem, ordem e pos ordem
 Dificuldade : <<<entender oq sao essas ordens>>>
