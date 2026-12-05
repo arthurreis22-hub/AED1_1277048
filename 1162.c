@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1162>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1162
 Data        : 05/12/2026
 Objetivo    : Calcular a quantidade minima de trocas para ordenar os vagoes
 Dificuldade : <<<entender como contar as trocas sem precisar comparar todos os pares>>>
