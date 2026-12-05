@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : <<<Arthur Reis Martins>>>
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/<<2448>>
+Data        : 18/11/2026
+Objetivo    : Calcular qnt tempo o carteiro vai demorar pra entregar tudo na ordem certa
+Dificuldade : <<<nao muita, usar busca binaria de forma bem direta>>>
+Uso de IA   : <<<Nao foi usada>>>
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 
 int busca_binaria(int casas[], int n, int valor) {
