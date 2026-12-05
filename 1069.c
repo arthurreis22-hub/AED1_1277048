@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1069>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1069
 Data        : 05/12/2026
 Objetivo    : Contar a quantidade de diamantes completos usando uma pilha
 Dificuldade : <<<conseguir entender quando empilhar e desempilhar os caracteres>>>
