@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1191>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1191
 Data        : 05/12/2026
 Objetivo    : Reconstruir uma arvore binaria e imprimir seu percurso posfixo
 Dificuldade : <<<conseguir separar os elementos da arvore em cada chamada recursiva>>>
