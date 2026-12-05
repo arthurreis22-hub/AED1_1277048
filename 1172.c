@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1172>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1172
 Data        : 05/12/2026
 Objetivo    : Substituir os valores menores ou iguais a zero por 1 usando ponteiros
 Dificuldade : <<<conseguir percorrer e alterar os valores do vetor usando apenas ponteiros>>>
