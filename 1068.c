@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1068>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1068
 Data        : 24/11/2026
 Objetivo    : verificar se os parentes estao condizentes
 Dificuldade : <<<Leitura da entrada dar certo>>>
