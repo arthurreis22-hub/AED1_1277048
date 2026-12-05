@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1062>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1062
 Data        : 26/11/2026
 Objetivo    : verificar as possibilidades e se aas sequencias sao possiveis mesmo ou n
 Dificuldade : <<<ficar alternando entre pop e push pra conseguir verificar a sequencia dos vagoes>>>
