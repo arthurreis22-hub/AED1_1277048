@@ -1,90 +1,134 @@
+
 /* --------------------------------------------------------------------------
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/<<1610>>
-Data        : 18/11/2026
-Objetivo    : Verificar se tem ciclos na dependencia dos documentos
-Dificuldade : <<<Usar DFS em um grafo direcionado para identificar esses ciclos>>>
-Uso de IA   : <<<Como saber q a dependencia de um documento ja voltou e ja tinha sido visitada>>>
+Data        : 05/12/2026
+Objetivo    : Verificar se existe um ciclo em um grafo direcionado
+Dificuldade : <<<conseguir entender como identificar um ciclo no grafo>>>
+Uso de IA   : <<<explicar melhor como funciona a ordenacao topologica para detectar ciclos>>>
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
 #include <stdlib.h>
 
-int *visitado;
-int *inicio;
-int *destino;
-int *prox;
-int arestas;
+typedef struct No {
+    int destino;
+    struct No *prox;
+} No;
 
-int dfs(int u) {
-    int i, v;
+void inserirAresta(No **lista, int origem, int destino, int *grau) {
+    No *novo;
 
-    visitado[u] = 1;
+    novo = malloc(sizeof(No));
 
-    for (i = inicio[u]; i != -1; i = prox[i]) {
-        v = destino[i];
+    novo->destino = destino;
+    novo->prox = lista[origem];
 
-        if (visitado[v] == 1)
-            return 1;
+    lista[origem] = novo;
 
-        if (visitado[v] == 0) {
-            if (dfs(v))
-                return 1;
+    grau[destino]++;
+}
+
+int verificarCiclo(No **lista, int grau[], int n) {
+    int *fila;
+    int inicio, fim;
+    int atual, processados;
+    int i;
+    No *aux;
+
+    fila = malloc(n * sizeof(int));
+
+    inicio = 0;
+    fim = 0;
+    processados = 0;
+
+    for (i = 1; i <= n; i++) {
+        if (grau[i] == 0) {
+            fila[fim] = i;
+            fim++;
         }
     }
 
-    visitado[u] = 2;
+    while (inicio < fim) {
+        atual = fila[inicio];
+        inicio++;
 
-    return 0;
+        processados++;
+
+        aux = lista[atual];
+
+        while (aux != NULL) {
+            grau[aux->destino]--;
+
+            if (grau[aux->destino] == 0) {
+                fila[fim] = aux->destino;
+                fim++;
+            }
+
+            aux = aux->prox;
+        }
+    }
+
+    free(fila);
+
+    if (processados == n)
+        return 0;
+
+    return 1;
+}
+
+void liberarLista(No **lista, int n) {
+    int i;
+    No *atual;
+    No *aux;
+
+    for (i = 1; i <= n; i++) {
+        atual = lista[i];
+
+        while (atual != NULL) {
+            aux = atual;
+            atual = atual->prox;
+            free(aux);
+        }
+    }
+
+    free(lista);
 }
 
 int main() {
-    int T, N, M;
-    int i, A, B, ciclo;
+    int t, n, m;
+    int i, origem, destino;
+    int *grau;
+    No **lista;
 
-    scanf("%d", &T);
+    scanf("%d", &t);
 
-    while (T--) {
-        scanf("%d %d", &N, &M);
+    for (i = 0; i < t; i++) {
+        scanf("%d %d", &n, &m);
 
-        visitado = calloc(N + 1, sizeof(int));
-        inicio = malloc((N + 1) * sizeof(int));
-        destino = malloc(M * sizeof(int));
-        prox = malloc(M * sizeof(int));
+        lista = malloc((n + 1) * sizeof(No *));
+        grau = malloc((n + 1) * sizeof(int));
 
-        for (i = 1; i <= N; i++)
-            inicio[i] = -1;
-
-        arestas = 0;
-
-        for (i = 0; i < M; i++) {
-            scanf("%d %d", &A, &B);
-
-            destino[arestas] = B;
-            prox[arestas] = inicio[A];
-            inicio[A] = arestas;
-
-            arestas++;
+        for (origem = 1; origem <= n; origem++) {
+            lista[origem] = NULL;
+            grau[origem] = 0;
         }
 
-        ciclo = 0;
+        for (origem = 0; origem < m; origem++) {
+            scanf("%d %d", &origem, &destino);
 
-        for (i = 1; i <= N && !ciclo; i++) {
-            if (visitado[i] == 0)
-                ciclo = dfs(i);
+            inserirAresta(lista, origem, destino, grau);
         }
 
-        if (ciclo)
+        if (verificarCiclo(lista, grau, n) == 1)
             printf("SIM\n");
         else
             printf("NAO\n");
 
-        free(visitado);
-        free(inicio);
-        free(destino);
-        free(prox);
+        liberarLista(lista, n);
+        free(grau);
     }
 
     return 0;
