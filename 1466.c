@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1466>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1466
 Data        : 05/12/2026
 Objetivo    : Montar uma arvore binaria e imprimir seus elementos por nivel
 Dificuldade : <<<entender como percorrer a arvore por nivel usando uma fila>>>
