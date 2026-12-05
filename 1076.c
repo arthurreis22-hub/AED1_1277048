@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1076>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1076
 Data        : 05/12/2026
 Objetivo    : Calcular a quantidade de movimentos para desenhar o labirinto
 Dificuldade : <<<conseguir entender como contar os movimentos durante a busca em profundidade>>>
