@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1557>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1557
 Data        : 05/12/2026
 Objetivo    : Montar e imprimir uma matriz quadrada com potencias de 2
 Dificuldade : <<<conseguir entender como preencher a matriz seguindo a sequencia das potencias de 2>>>
