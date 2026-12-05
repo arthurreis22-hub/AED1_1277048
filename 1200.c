@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1200>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1200
 Data        : 05/12/2026
 Objetivo    : Inserir, buscar e imprimir elementos de uma arvore binaria de pesquisa
 Dificuldade : <<<entender como funcionam as insercoes e buscas na arvore>>>
