@@ -4,9 +4,9 @@ Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1548
 Data        : 05/12/2026
-Objetivo    : Contar quantos alunos continuam na mesma posição depois da fila ser ordenada.
+Objetivo    : Contar quantos alunos continuam na mesma posiÃ§Ã£o depois da fila ser ordenada.
 Dificuldade : <<<entender como comparar a fila original com a fila ordenada>>>
-Uso de IA   : <<<explicar melhor como ordenar as alturas e contar os alunos que não mudaram de posição>>>
+Uso de IA   : <<<explicar melhor como ordenar as alturas e contar os alunos que nÃ£o mudaram de posiÃ§Ã£o>>>
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
