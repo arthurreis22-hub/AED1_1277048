@@ -3,7 +3,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1201>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1201
 Data        : 05/12/2026
 Objetivo    : Realizar operacoes de insercao, busca e remocao em uma ABP
 Dificuldade : <<<conseguir entender como remover um no sem desorganizar a arvore>>>
