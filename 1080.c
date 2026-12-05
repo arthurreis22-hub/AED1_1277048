@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Arthur Reis Martins>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1080>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1080
 Data        : 21/09/2026
 Objetivo    : Ler cem números e devolver o maior e sua posição.
 Dificuldade : <<<Não houve dificuldade>>>
